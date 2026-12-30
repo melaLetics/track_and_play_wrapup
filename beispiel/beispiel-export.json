@@ -1,0 +1,3430 @@
+{
+ "schemaVersion": 1,
+ "exportedAt": "2026-12-30T12:00:00.000",
+ "players": [
+  {
+   "name": "Alex",
+   "archived": false
+  },
+  {
+   "name": "Kim",
+   "archived": false
+  },
+  {
+   "name": "Robin",
+   "archived": false
+  },
+  {
+   "name": "Sascha",
+   "archived": false
+  },
+  {
+   "name": "Toni",
+   "archived": false
+  }
+ ],
+ "decks": [
+  {
+   "ownerName": "Alex",
+   "name": "Sturmflug",
+   "commanderName": "Inniaz, the Gale Force",
+   "secondCommanderName": null,
+   "colorIdentity": "WU"
+  },
+  {
+   "ownerName": "Alex",
+   "name": "Grabgeflüster",
+   "commanderName": "Muldrotha, the Gravetide",
+   "secondCommanderName": null,
+   "colorIdentity": "UBG"
+  },
+  {
+   "ownerName": "Alex",
+   "name": "Doppelt hält besser",
+   "commanderName": "Tymna the Weaver",
+   "secondCommanderName": "Thrasios, Triton Hero",
+   "colorIdentity": "WUBG"
+  },
+  {
+   "ownerName": "Alex",
+   "name": "Alles brennt",
+   "commanderName": "Krenko, Mob Boss",
+   "secondCommanderName": null,
+   "colorIdentity": "R"
+  },
+  {
+   "ownerName": "Kim",
+   "name": "Zahnrad",
+   "commanderName": "Urza, Lord High Artificer",
+   "secondCommanderName": null,
+   "colorIdentity": "U"
+  },
+  {
+   "ownerName": "Robin",
+   "name": "Rudel",
+   "commanderName": "Ghalta, Primal Hunger",
+   "secondCommanderName": null,
+   "colorIdentity": "G"
+  },
+  {
+   "ownerName": "Sascha",
+   "name": "Blutmond",
+   "commanderName": "Edgar Markov",
+   "secondCommanderName": null,
+   "colorIdentity": "WBR"
+  }
+ ],
+ "groups": [],
+ "games": [
+  {
+   "playedAt": "2025-01-26T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "live",
+   "durationSeconds": 7191,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Doppelt hält besser",
+     "deckOwnerName": null,
+     "commanderName": "Tymna the Weaver",
+     "secondCommanderName": "Thrasios, Triton Hero",
+     "colorIdentity": "WUBG",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 28
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2025-08-23T19:30:00.000",
+   "mode": "commander",
+   "groupName": null,
+   "entryMode": "live",
+   "durationSeconds": 8051,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Grabgeflüster",
+     "deckOwnerName": null,
+     "commanderName": "Muldrotha, the Gravetide",
+     "secondCommanderName": null,
+     "colorIdentity": "UBG",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 18
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    }
+   ],
+   "commanderDamageTotals": [
+    {
+     "receiverIndex": 1,
+     "sourceIndex": 0,
+     "commanderSlot": "primary",
+     "amount": 23
+    }
+   ]
+  },
+  {
+   "playedAt": "2025-07-26T19:30:00.000",
+   "mode": "commander",
+   "groupName": null,
+   "entryMode": "manual",
+   "durationSeconds": null,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": null
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2025-04-05T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "manual",
+   "durationSeconds": null,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Grabgeflüster",
+     "deckOwnerName": null,
+     "commanderName": "Muldrotha, the Gravetide",
+     "secondCommanderName": null,
+     "colorIdentity": "UBG",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-04-16T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "manual",
+   "durationSeconds": null,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-12-15T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "live",
+   "durationSeconds": 4032,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 20
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-11-13T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "live",
+   "durationSeconds": 7357,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Grabgeflüster",
+     "deckOwnerName": null,
+     "commanderName": "Muldrotha, the Gravetide",
+     "secondCommanderName": null,
+     "colorIdentity": "UBG",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 34
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-04-17T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "manual",
+   "durationSeconds": null,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": null
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-05-05T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "live",
+   "durationSeconds": 8853,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 22
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-11-25T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "live",
+   "durationSeconds": 4019,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 2
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-06-20T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "live",
+   "durationSeconds": 8790,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 19
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-08-26T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "manual",
+   "durationSeconds": null,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Grabgeflüster",
+     "deckOwnerName": null,
+     "commanderName": "Muldrotha, the Gravetide",
+     "secondCommanderName": null,
+     "colorIdentity": "UBG",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-03-16T19:30:00.000",
+   "mode": "commander",
+   "groupName": null,
+   "entryMode": "manual",
+   "durationSeconds": null,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-02-20T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "manual",
+   "durationSeconds": null,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Alles brennt",
+     "deckOwnerName": null,
+     "commanderName": "Krenko, Mob Boss",
+     "secondCommanderName": null,
+     "colorIdentity": "R",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": null
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-03-21T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "live",
+   "durationSeconds": 7544,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Grabgeflüster",
+     "deckOwnerName": null,
+     "commanderName": "Muldrotha, the Gravetide",
+     "secondCommanderName": null,
+     "colorIdentity": "UBG",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 14
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-05-21T19:30:00.000",
+   "mode": "commander",
+   "groupName": null,
+   "entryMode": "manual",
+   "durationSeconds": null,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Grabgeflüster",
+     "deckOwnerName": null,
+     "commanderName": "Muldrotha, the Gravetide",
+     "secondCommanderName": null,
+     "colorIdentity": "UBG",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": null
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-03-19T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "manual",
+   "durationSeconds": null,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": null
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-02-19T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "manual",
+   "durationSeconds": null,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Doppelt hält besser",
+     "deckOwnerName": null,
+     "commanderName": "Tymna the Weaver",
+     "secondCommanderName": "Thrasios, Triton Hero",
+     "colorIdentity": "WUBG",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-07-06T19:30:00.000",
+   "mode": "commander",
+   "groupName": null,
+   "entryMode": "live",
+   "durationSeconds": 8808,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 29
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-11-20T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "live",
+   "durationSeconds": 2961,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Alles brennt",
+     "deckOwnerName": null,
+     "commanderName": "Krenko, Mob Boss",
+     "secondCommanderName": null,
+     "colorIdentity": "R",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 3
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-02-03T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "live",
+   "durationSeconds": 5594,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 25
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-06-19T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "live",
+   "durationSeconds": 8878,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Doppelt hält besser",
+     "deckOwnerName": null,
+     "commanderName": "Tymna the Weaver",
+     "secondCommanderName": "Thrasios, Triton Hero",
+     "colorIdentity": "WUBG",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 36
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-02-06T19:30:00.000",
+   "mode": "commander",
+   "groupName": null,
+   "entryMode": "live",
+   "durationSeconds": 2926,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Grabgeflüster",
+     "deckOwnerName": null,
+     "commanderName": "Muldrotha, the Gravetide",
+     "secondCommanderName": null,
+     "colorIdentity": "UBG",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 18
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-05-09T19:30:00.000",
+   "mode": "commander",
+   "groupName": null,
+   "entryMode": "live",
+   "durationSeconds": 5457,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Alles brennt",
+     "deckOwnerName": null,
+     "commanderName": "Krenko, Mob Boss",
+     "secondCommanderName": null,
+     "colorIdentity": "R",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 29
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-12-23T19:30:00.000",
+   "mode": "commander",
+   "groupName": null,
+   "entryMode": "live",
+   "durationSeconds": 7055,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 21
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-08-21T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "live",
+   "durationSeconds": 2954,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Alles brennt",
+     "deckOwnerName": null,
+     "commanderName": "Krenko, Mob Boss",
+     "secondCommanderName": null,
+     "colorIdentity": "R",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 36
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    }
+   ],
+   "commanderDamageTotals": [
+    {
+     "receiverIndex": 1,
+     "sourceIndex": 0,
+     "commanderSlot": "primary",
+     "amount": 23
+    }
+   ]
+  },
+  {
+   "playedAt": "2026-11-20T19:30:00.000",
+   "mode": "commander",
+   "groupName": null,
+   "entryMode": "live",
+   "durationSeconds": 8001,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Doppelt hält besser",
+     "deckOwnerName": null,
+     "commanderName": "Tymna the Weaver",
+     "secondCommanderName": "Thrasios, Triton Hero",
+     "colorIdentity": "WUBG",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 5
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-09-16T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "manual",
+   "durationSeconds": null,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Grabgeflüster",
+     "deckOwnerName": null,
+     "commanderName": "Muldrotha, the Gravetide",
+     "secondCommanderName": null,
+     "colorIdentity": "UBG",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-03-17T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "live",
+   "durationSeconds": 8846,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Alles brennt",
+     "deckOwnerName": null,
+     "commanderName": "Krenko, Mob Boss",
+     "secondCommanderName": null,
+     "colorIdentity": "R",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 6
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-01-04T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "manual",
+   "durationSeconds": null,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-03-04T19:30:00.000",
+   "mode": "commander",
+   "groupName": null,
+   "entryMode": "live",
+   "durationSeconds": 9085,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 13
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-07-17T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "live",
+   "durationSeconds": 6467,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 23
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    }
+   ],
+   "commanderDamageTotals": [
+    {
+     "receiverIndex": 1,
+     "sourceIndex": 0,
+     "commanderSlot": "primary",
+     "amount": 23
+    }
+   ]
+  },
+  {
+   "playedAt": "2026-03-18T19:30:00.000",
+   "mode": "commander",
+   "groupName": null,
+   "entryMode": "manual",
+   "durationSeconds": null,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Grabgeflüster",
+     "deckOwnerName": null,
+     "commanderName": "Muldrotha, the Gravetide",
+     "secondCommanderName": null,
+     "colorIdentity": "UBG",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-08-23T19:30:00.000",
+   "mode": "commander",
+   "groupName": null,
+   "entryMode": "manual",
+   "durationSeconds": null,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Doppelt hält besser",
+     "deckOwnerName": null,
+     "commanderName": "Tymna the Weaver",
+     "secondCommanderName": "Thrasios, Triton Hero",
+     "colorIdentity": "WUBG",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-11-25T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "live",
+   "durationSeconds": 4233,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Alles brennt",
+     "deckOwnerName": null,
+     "commanderName": "Krenko, Mob Boss",
+     "secondCommanderName": null,
+     "colorIdentity": "R",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 3
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-12-25T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "live",
+   "durationSeconds": 5766,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Grabgeflüster",
+     "deckOwnerName": null,
+     "commanderName": "Muldrotha, the Gravetide",
+     "secondCommanderName": null,
+     "colorIdentity": "UBG",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 6
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-03-02T19:30:00.000",
+   "mode": "commander",
+   "groupName": null,
+   "entryMode": "live",
+   "durationSeconds": 5116,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Grabgeflüster",
+     "deckOwnerName": null,
+     "commanderName": "Muldrotha, the Gravetide",
+     "secondCommanderName": null,
+     "colorIdentity": "UBG",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 19
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-08-28T19:30:00.000",
+   "mode": "commander",
+   "groupName": null,
+   "entryMode": "live",
+   "durationSeconds": 6927,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 4
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-06-16T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "live",
+   "durationSeconds": 6879,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 14
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    }
+   ],
+   "commanderDamageTotals": [
+    {
+     "receiverIndex": 1,
+     "sourceIndex": 0,
+     "commanderSlot": "primary",
+     "amount": 23
+    }
+   ]
+  },
+  {
+   "playedAt": "2026-01-01T19:30:00.000",
+   "mode": "commander",
+   "groupName": null,
+   "entryMode": "manual",
+   "durationSeconds": null,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-01-28T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "live",
+   "durationSeconds": 8402,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Doppelt hält besser",
+     "deckOwnerName": null,
+     "commanderName": "Tymna the Weaver",
+     "secondCommanderName": "Thrasios, Triton Hero",
+     "colorIdentity": "WUBG",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 28
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-04-13T19:30:00.000",
+   "mode": "commander",
+   "groupName": null,
+   "entryMode": "manual",
+   "durationSeconds": null,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": null
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-10-22T19:30:00.000",
+   "mode": "commander",
+   "groupName": null,
+   "entryMode": "manual",
+   "durationSeconds": null,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Doppelt hält besser",
+     "deckOwnerName": null,
+     "commanderName": "Tymna the Weaver",
+     "secondCommanderName": "Thrasios, Triton Hero",
+     "colorIdentity": "WUBG",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-08-23T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "live",
+   "durationSeconds": 8083,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 2
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-11-25T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "live",
+   "durationSeconds": 5086,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Grabgeflüster",
+     "deckOwnerName": null,
+     "commanderName": "Muldrotha, the Gravetide",
+     "secondCommanderName": null,
+     "colorIdentity": "UBG",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 28
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-06-07T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "live",
+   "durationSeconds": 4613,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Grabgeflüster",
+     "deckOwnerName": null,
+     "commanderName": "Muldrotha, the Gravetide",
+     "secondCommanderName": null,
+     "colorIdentity": "UBG",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 34
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-08-17T19:30:00.000",
+   "mode": "commander",
+   "groupName": null,
+   "entryMode": "live",
+   "durationSeconds": 6908,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 24
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    }
+   ],
+   "commanderDamageTotals": [
+    {
+     "receiverIndex": 1,
+     "sourceIndex": 0,
+     "commanderSlot": "primary",
+     "amount": 23
+    }
+   ]
+  },
+  {
+   "playedAt": "2026-05-12T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "live",
+   "durationSeconds": 5602,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 24
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-02-24T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "live",
+   "durationSeconds": 7677,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 23
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-10-14T19:30:00.000",
+   "mode": "commander",
+   "groupName": null,
+   "entryMode": "live",
+   "durationSeconds": 4434,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Alles brennt",
+     "deckOwnerName": null,
+     "commanderName": "Krenko, Mob Boss",
+     "secondCommanderName": null,
+     "colorIdentity": "R",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 22
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-12-02T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "manual",
+   "durationSeconds": null,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Grabgeflüster",
+     "deckOwnerName": null,
+     "commanderName": "Muldrotha, the Gravetide",
+     "secondCommanderName": null,
+     "colorIdentity": "UBG",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": null
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-10-06T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "manual",
+   "durationSeconds": null,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-08-20T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "manual",
+   "durationSeconds": null,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Grabgeflüster",
+     "deckOwnerName": null,
+     "commanderName": "Muldrotha, the Gravetide",
+     "secondCommanderName": null,
+     "colorIdentity": "UBG",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": null
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-08-16T19:30:00.000",
+   "mode": "commander",
+   "groupName": null,
+   "entryMode": "live",
+   "durationSeconds": 6396,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 28
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-08-06T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "live",
+   "durationSeconds": 4542,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Doppelt hält besser",
+     "deckOwnerName": null,
+     "commanderName": "Tymna the Weaver",
+     "secondCommanderName": "Thrasios, Triton Hero",
+     "colorIdentity": "WUBG",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 31
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-08-12T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "live",
+   "durationSeconds": 5423,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Grabgeflüster",
+     "deckOwnerName": null,
+     "commanderName": "Muldrotha, the Gravetide",
+     "secondCommanderName": null,
+     "colorIdentity": "UBG",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 19
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-08-26T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "manual",
+   "durationSeconds": null,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": null
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-04-01T19:30:00.000",
+   "mode": "commander",
+   "groupName": null,
+   "entryMode": "live",
+   "durationSeconds": 4549,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 6
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-10-01T19:30:00.000",
+   "mode": "commander",
+   "groupName": null,
+   "entryMode": "manual",
+   "durationSeconds": null,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-06-08T19:30:00.000",
+   "mode": "commander",
+   "groupName": null,
+   "entryMode": "manual",
+   "durationSeconds": null,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": null
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-02-09T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "live",
+   "durationSeconds": 7451,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Alles brennt",
+     "deckOwnerName": null,
+     "commanderName": "Krenko, Mob Boss",
+     "secondCommanderName": null,
+     "colorIdentity": "R",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 36
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    }
+   ],
+   "commanderDamageTotals": [
+    {
+     "receiverIndex": 1,
+     "sourceIndex": 0,
+     "commanderSlot": "primary",
+     "amount": 23
+    }
+   ]
+  },
+  {
+   "playedAt": "2026-11-05T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "live",
+   "durationSeconds": 3114,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 21
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-03-06T19:30:00.000",
+   "mode": "commander",
+   "groupName": "Donnerstagsrunde",
+   "entryMode": "live",
+   "durationSeconds": 6192,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 19
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    }
+   ],
+   "commanderDamageTotals": []
+  },
+  {
+   "playedAt": "2026-06-06T19:30:00.000",
+   "mode": "commander",
+   "groupName": null,
+   "entryMode": "live",
+   "durationSeconds": 8629,
+   "isDraw": false,
+   "participants": [
+    {
+     "playerName": "Alex",
+     "deckName": "Sturmflug",
+     "deckOwnerName": null,
+     "commanderName": "Inniaz, the Gale Force",
+     "secondCommanderName": null,
+     "colorIdentity": "WU",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Kim",
+     "deckName": "Zahnrad",
+     "deckOwnerName": null,
+     "commanderName": "Urza, Lord High Artificer",
+     "secondCommanderName": null,
+     "colorIdentity": "U",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Robin",
+     "deckName": "Rudel",
+     "deckOwnerName": null,
+     "commanderName": "Ghalta, Primal Hunger",
+     "secondCommanderName": null,
+     "colorIdentity": "G",
+     "isWinner": false,
+     "placement": 2,
+     "startingLife": 40,
+     "minLifeReached": 0
+    },
+    {
+     "playerName": "Sascha",
+     "deckName": "Blutmond",
+     "deckOwnerName": null,
+     "commanderName": "Edgar Markov",
+     "secondCommanderName": null,
+     "colorIdentity": "WBR",
+     "isWinner": true,
+     "placement": 1,
+     "startingLife": 40,
+     "minLifeReached": 33
+    }
+   ],
+   "commanderDamageTotals": []
+  }
+ ]
+}
